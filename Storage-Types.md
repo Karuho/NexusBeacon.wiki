@@ -9,7 +9,7 @@ storage:
 
 ---
 
-# Available Storage Types
+## Available Storage Types
 
 | Type | Description | Recommended For |
 | --- | --- | --- |
