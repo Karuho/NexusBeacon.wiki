@@ -1,4 +1,4 @@
-# Welcome to the NexusBeacon Wiki
+# NexusBeacon Wiki
 
 ![NexusBeacon GUI](https://dynacraft.cl/assets/img/nexubeacon_full_logo.png)
 
