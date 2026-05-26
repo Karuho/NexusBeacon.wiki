@@ -1,4 +1,3 @@
-
 NexusBeacon supports multiple storage systems depending on your server size and requirements.
 
 Storage type can be configured inside:
@@ -10,7 +9,7 @@ storage:
 
 ---
 
-## Available Storage Types
+# Available Storage Types
 
 | Type | Description | Recommended For |
 | --- | --- | --- |
