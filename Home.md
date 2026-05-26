@@ -1,5 +1,7 @@
 # Welcome to the NexusBeacon Wiki
 
+![NexusBeacon GUI](https://dynacraft.cl/assets/img/nexubeacon_full_logo.png)
+
 Welcome to the official NexusBeacon Wiki.
 
 NexusBeacon is an advanced beacon system designed for modern Minecraft servers running Paper/Purpur 1.21+.
