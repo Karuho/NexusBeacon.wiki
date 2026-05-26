@@ -1,3 +1,5 @@
+# Internal Placeholders
+
 NexusBeacon includes internal placeholders that can be used in GUIs, lore, messages and other configurable sections.
 
 ---
@@ -77,3 +79,63 @@ Example GUI title:
 ```yaml
 title: "&bNexusBeacon &8- &f%player%"
 ```
+
+# External Placeholders
+
+NexusBeacon includes PlaceholderAPI support for external plugins such as:
+
+- DecentHolograms
+- DeluxeMenus
+- TAB
+- Scoreboard plugins
+- Chat plugins
+- Other PlaceholderAPI compatible plugins
+
+---
+
+## Plugin Placeholders
+
+| Placeholder | Description |
+| --- | --- |
+| `%nexusbeacon_plugin_name%` | Plugin name. |
+| `%nexusbeacon_plugin_version%` | Current plugin version. |
+
+---
+
+## Player Placeholders
+
+| Placeholder | Description |
+| --- | --- |
+| `%nexusbeacon_player%` | Player name. |
+| `%nexusbeacon_player_uuid%` | Player UUID. |
+
+---
+
+## Beacon Placeholders
+
+| Placeholder | Description |
+| --- | --- |
+| `%nexusbeacon_beacon_id%` | Beacon identifier. |
+| `%nexusbeacon_beacon_unique_id%` | Beacon unique UUID identifier. |
+| `%nexusbeacon_beacon_owner%` | Beacon owner name. |
+| `%nexusbeacon_active_effects%` | Amount of active effects. |
+| `%nexusbeacon_beacon_world%` | Beacon world name. |
+| `%nexusbeacon_beacon_x%` | Beacon X coordinate. |
+| `%nexusbeacon_beacon_y%` | Beacon Y coordinate. |
+| `%nexusbeacon_beacon_z%` | Beacon Z coordinate. |
+| `%nexusbeacon_beacon_location%` | Formatted beacon location. |
+| `%nexusbeacon_beacon_range%` | Current beacon range. |
+| `%nexusbeacon_beacon_level%` | Current beacon level. |
+| `%nexusbeacon_trusted_players%` | Amount of trusted players. |
+| `%nexusbeacon_protect_base_blocks%` | Whether base protection is enabled. |
+| `%nexusbeacon_beam_style%` | Current beam style. |
+| `%nexusbeacon_range_particle_type%` | Current range particle type. |
+| `%nexusbeacon_range_particles_enabled%` | Whether range particles are enabled. |
+
+---
+
+## Notes
+
+- Beacon placeholders use the nearest NexusBeacon relative to the player.
+- If no beacon is found nearby, placeholders may return empty values.
+- Some placeholders require the player to be online.
