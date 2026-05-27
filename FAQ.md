@@ -305,15 +305,31 @@ config.yml
 
 ## Is NexusBeacon open source?
 
-Yes.
+No.
 
-However:
+NexusBeacon is proprietary source-available software.
 
-- You may learn from the code.
-- You may modify the plugin for personal/server use.
-- You may not resell, redistribute commercially, rent, sublicense, or claim the project as your own without permission from the author.
+The source code is visible for educational purposes and private server customization only.
 
-See the LICENSE file for details.
+You may:
+
+- Learn from the code
+- Modify the plugin for personal/private server use
+- Configure and adapt it for your own server
+
+You may NOT:
+
+- Redistribute the plugin
+- Sell the plugin
+- Rent the plugin
+- Reupload modified versions
+- Clone the project and present it as your own
+- Use substantial parts of the code in commercial products
+- Sublicense or commercially exploit the project without explicit permission from the author
+
+All rights remain reserved by the author.
+
+See the LICENSE file for full details.
 
 ---
 
